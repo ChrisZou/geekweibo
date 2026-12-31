@@ -3,6 +3,9 @@
 ENV["RAILS_ENV"] ||= ENV["RACK_ENV"] || "development"
 ENV["NODE_ENV"]  ||= "development"
 
+# webpack-cli 3's compile cache parses ESM dependencies as CommonJS.
+ENV["DISABLE_V8_COMPILE_CACHE"] = "1"
+
 require "pathname"
 ENV["BUNDLE_GEMFILE"] ||= File.expand_path("../../Gemfile",
   Pathname.new(__FILE__).realpath)
