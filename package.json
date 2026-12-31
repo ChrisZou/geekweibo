@@ -1,6 +1,13 @@
 {
   "name": "geekweibo",
   "private": true,
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "resolutions": {
+    "@rails/webpacker/compression-webpack-plugin": "6.1.2",
+    "**/css-select/domutils": "4.1.2"
+  },
   "dependencies": {
     "@chenfengyuan/vue-qrcode": "^1.0.2",
     "@hotwired/turbo": "hotwired/turbo#refs/tags/dev-builds/ea00632",
